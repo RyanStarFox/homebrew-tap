@@ -1,8 +1,8 @@
 # Ad-hoc signed and not notarized. Install with:
 #   brew install --cask --no-quarantine ryanstarfox/tap/macpower
 cask "macpower" do
-  version "2.4.0"
-  sha256 "5ea8e2d5e640510d4439337ba4fff62bfc29eeb8c97fa05a64f376094bbcbca6"
+  version "2.4.1"
+  sha256 "a0ebebb339e2af5c10481ede48789df6918b86ef44704f6e2803dd4e4d454f5d"
 
   url "https://github.com/RyanStarFox/MacPower/releases/download/v#{version}/MacPower-#{version}.dmg"
   name "MacPower"
